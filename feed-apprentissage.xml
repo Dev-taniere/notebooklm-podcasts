@@ -9,7 +9,7 @@
     <itunes:summary>Mes podcasts d'apprentissage, tous sujets confondus (branding, technologie, gestion, culture…), générés par NotebookLM.</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Education"/>
-    <lastBuildDate>Wed, 02 Dec 2026 21:10:02 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 22:55:57 +0000</lastBuildDate>
     <itunes:image href="https://dev-taniere.github.io/notebooklm-podcasts/cover-apprentissage.png"/>
     <image>
       <url>https://dev-taniere.github.io/notebooklm-podcasts/cover-apprentissage.png</url>
@@ -17,13 +17,13 @@
       <link>https://dev-taniere.github.io/notebooklm-podcasts/</link>
     </image>
     <item>
-      <title>Données bronze, argent et or : trois notions à ne pas confondre (version courte)</title>
-      <description>Résumé court de neuf sources : l'architecture en médaillon (bronze, argent, or), le golden record (fiche de référence) et les golden et silver datasets qui servent à évaluer une IA, avec les désaccords entre les sources.</description>
-      <itunes:summary>Résumé court de neuf sources : l'architecture en médaillon (bronze, argent, or), le golden record (fiche de référence) et les golden et silver datasets qui servent à évaluer une IA, avec les désaccords entre les sources.</itunes:summary>
-      <pubDate>Wed, 02 Dec 2026 16:10:01 +0000</pubDate>
-      <enclosure url="https://dev-taniere.github.io/notebooklm-podcasts/audio/apprentissage/25af3a08-5787-4db7-ac49-b0b9a436859b.mp3" length="4193486" type="audio/mpeg"/>
-      <guid isPermaLink="false">25af3a08-5787-4db7-ac49-b0b9a436859b</guid>
-      <itunes:duration>00:05:42</itunes:duration>
+      <title>Données bronze, argent et or : trois notions à ne pas confondre (version courte, corrigée)</title>
+      <description>Résumé court de neuf sources et de la synthèse de TANIÈRE : l'architecture en médaillon (bronze, argent, or), le golden record (fiche de référence) et les golden et silver datasets qui servent à évaluer une IA, avec les écarts de vocabulaire entre les sources. Remplace la version du 2 décembre 2026, qui contenait deux inexactitudes.</description>
+      <itunes:summary>Résumé court de neuf sources et de la synthèse de TANIÈRE : l'architecture en médaillon (bronze, argent, or), le golden record (fiche de référence) et les golden et silver datasets qui servent à évaluer une IA, avec les écarts de vocabulaire entre les sources. Remplace la version du 2 décembre 2026, qui contenait deux inexactitudes.</itunes:summary>
+      <pubDate>Wed, 02 Dec 2026 17:55:55 +0000</pubDate>
+      <enclosure url="https://dev-taniere.github.io/notebooklm-podcasts/audio/apprentissage/31bebb8b-3c68-40d3-a961-bd6009b27867.mp3" length="3692654" type="audio/mpeg"/>
+      <guid isPermaLink="false">31bebb8b-3c68-40d3-a961-bd6009b27867</guid>
+      <itunes:duration>00:05:01</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
