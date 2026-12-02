@@ -5,8 +5,11 @@ Hébergé via **GitHub Pages**. S'abonner dans une app de podcast (AntennaPod, A
 
 **URL du flux :** https://dev-taniere.github.io/notebooklm-podcasts/feed.xml
 
-## Mettre à jour (ajouter les nouveaux podcasts)
+## Mettre à jour (contrôle avant publication)
 ```bash
-~/notebooklm-podcasts/update.sh
+./update.sh                          # retient et transcrit les nouveaux audios, ne publie rien
+./controle.py lister                 # ce qui attend, et ce qui manque
+./controle.py publier <ID>           # aperçu
+./controle.py publier <ID> --confirme
 ```
-Le script détecte les nouveaux aperçus audio du notebook, les télécharge, régénère `feed.xml` et pousse.
+Un épisode ne se publie qu'une fois transcrit, comparé à ses sources et confirmé. Ne jamais faire `git add -A` : nommer les fichiers.
