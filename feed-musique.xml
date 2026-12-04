@@ -9,13 +9,23 @@
     <itunes:summary>Tours d'horizon audio des actualités de l'industrie musicale, générés par NotebookLM à partir des bulletins collectés automatiquement.</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Education"/>
-    <lastBuildDate>Wed, 02 Dec 2026 22:55:56 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 00:14:38 +0000</lastBuildDate>
     <itunes:image href="https://dev-taniere.github.io/notebooklm-podcasts/cover-musique.png"/>
     <image>
       <url>https://dev-taniere.github.io/notebooklm-podcasts/cover-musique.png</url>
       <title>Daily News — Industrie musicale</title>
       <link>https://dev-taniere.github.io/notebooklm-podcasts/</link>
     </image>
+    <item>
+      <title>Taylor Swift rachète ses masters originaux</title>
+      <description>Daily News — Industrie musicale — Taylor Swift rachète ses masters originaux.</description>
+      <itunes:summary>Daily News — Industrie musicale — Taylor Swift rachète ses masters originaux.</itunes:summary>
+      <pubDate>Thu, 03 Dec 2026 19:14:38 -0500</pubDate>
+      <enclosure url="https://dev-taniere.github.io/notebooklm-podcasts/audio/musique/7e42aae7-a06d-4781-bfc5-d09c6a5a6bcd.mp3" length="870769" type="audio/mpeg"/>
+      <guid isPermaLink="false">7e42aae7-a06d-4781-bfc5-d09c6a5a6bcd</guid>
+      <itunes:duration>00:01:10</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>La résistance québécoise aux algorithmes musicaux</title>
       <description>Daily News — Industrie musicale — La résistance québécoise aux algorithmes musicaux.</description>
