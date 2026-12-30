@@ -9,13 +9,23 @@
     <itunes:summary>Tours d'horizon audio des actualités tech et intelligence artificielle, générés par NotebookLM à partir des bulletins collectés automatiquement.</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Education"/>
-    <lastBuildDate>Wed, 30 Dec 2026 23:03:13 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:04:27 +0000</lastBuildDate>
     <itunes:image href="https://dev-taniere.github.io/notebooklm-podcasts/cover-tech.png"/>
     <image>
       <url>https://dev-taniere.github.io/notebooklm-podcasts/cover-tech.png</url>
       <title>Daily News — Tech &amp; IA</title>
       <link>https://dev-taniere.github.io/notebooklm-podcasts/</link>
     </image>
+    <item>
+      <title>Agents IA : Muse, Dots, minis et Cora (2 au 10 décembre 2026)</title>
+      <description>Agents IA : Muse, Dots, minis et Cora (2 au 10 décembre 2026).</description>
+      <itunes:summary>Agents IA : Muse, Dots, minis et Cora (2 au 10 décembre 2026).</itunes:summary>
+      <pubDate>Wed, 30 Dec 2026 18:04:26 -0500</pubDate>
+      <enclosure url="https://dev-taniere.github.io/notebooklm-podcasts/audio/tech/8b3b059d-6147-468e-821d-0d0e32f6d4f7.mp3" length="1252887" type="audio/mpeg"/>
+      <guid isPermaLink="false">8b3b059d-6147-468e-821d-0d0e32f6d4f7</guid>
+      <itunes:duration>00:01:41</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ChatGPT peut désormais vendre vos voyages</title>
       <description>Daily News — Tech &amp; IA — ChatGPT peut désormais vendre vos voyages.</description>
